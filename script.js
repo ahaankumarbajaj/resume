@@ -35,3 +35,23 @@ function openModal(key) {
 function closeModal() {
   document.getElementById("modal").style.display = "none";
 }
+
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  faders.forEach(section => {
+    const top = section.getBoundingClientRect().top;
+    const trigger = window.innerHeight * 0.85;
+
+    if (top < trigger) {
+      section.classList.add('show');
+    }
+  });
+});
