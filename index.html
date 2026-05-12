@@ -1,0 +1,81 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ahaan Kumar Bajaj | Resume</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">RESUME</div>
+    <div class="nav-right">Ahaan</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+  <div class="hero-content">
+    <h1>Ahaan Kumar Bajaj</h1>
+    <p class="subtitle">
+      MBA Candidate | Digital Marketing & Strategy<br>
+      Experience with McKinsey, BCG, HUL, Aditya Birla Group
+    </p>
+    <div class="buttons">
+      <button class="btn primary">▶ View Experience</button>
+      <button class="btn secondary">ℹ About Me</button>
+    </div>
+  </div>
+
+  <div class="hero-image">
+  <img src="assets/profile.jpg" alt="Profile photo">
+</div>
+</section>
+
+  <!-- ROW: EXPERIENCE -->
+  <section class="row">
+    <h2>Professional Experience</h2>
+    <div class="row-cards">
+      <div class="card" onclick="openModal('flexing')">Flexing It</div>
+      <div class="card" onclick="openModal('creativestree')">Creative Stree</div>
+      <div class="card" onclick="openModal('quickrecruit')">QuickRecruit</div>
+    </div>
+  </section>
+
+  <!-- ROW: SKILLS -->
+  <section class="row">
+    <h2>Skills & Tools</h2>
+    <div class="row-cards">
+      <div class="card" onclick="openModal('ai')">AI Tools</div>
+      <div class="card" onclick="openModal('analytics')">Data & Analytics</div>
+      <div class="card" onclick="openModal('soft')">Soft Skills</div>
+    </div>
+  </section>
+
+  <!-- ROW: EDUCATION -->
+  <section class="row">
+    <h2>Education</h2>
+    <div class="row-cards">
+      <div class="card">MBA – International Business</div>
+      <div class="card">BBA – Rank 1 (95.51%)</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📍 New Delhi | 📧 ahaanbajaj036@gmail.com | 🔗 <a href="https://www.linkedin.com/in/ahaan-kumar-bajaj-203b34264/">Linkedin</a>
+ </p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <div id="modal-text"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
